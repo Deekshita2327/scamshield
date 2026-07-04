@@ -1,0 +1,660 @@
+/* ===========================
+        GLOBAL STYLES
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+
+    color:white;
+
+    min-height:100vh;
+
+}
+
+.hidden{
+    display:none;
+}
+
+section{
+    padding:60px 10%;
+}
+
+/* ===========================
+        NAVBAR
+=========================== */
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 10%;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+#darkModeBtn{
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#darkModeBtn:hover{
+
+    transform:scale(1.1);
+
+}
+
+/* ===========================
+        HERO
+=========================== */
+
+.hero{
+
+    text-align:center;
+
+}
+
+.hero h1{
+
+    font-size:52px;
+
+    margin-bottom:20px;
+
+    line-height:1.3;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    color:#dbeafe;
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+/* ===========================
+      INPUT SECTION
+=========================== */
+
+.scanner{
+
+    margin-top:50px;
+
+}
+
+.scanner h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    font-size:34px;
+
+}
+
+textarea{
+
+    width:100%;
+
+    height:220px;
+
+    border:none;
+
+    outline:none;
+
+    resize:none;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    font-size:18px;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    backdrop-filter:blur(10px);
+
+}
+
+textarea::placeholder{
+
+    color:#cbd5e1;
+
+}
+
+#analyzeBtn{
+
+    margin-top:30px;
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#analyzeBtn:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+
+    box-shadow:0px 15px 25px rgba(0,0,0,.3);
+
+}
+
+/* ===========================
+        LOADING
+=========================== */
+
+#loading{
+
+    text-align:center;
+
+}
+
+.spinner{
+
+    width:70px;
+
+    height:70px;
+
+    border:8px solid rgba(255,255,255,.2);
+
+    border-top:8px solid white;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    animation:spin 1s linear infinite;
+
+}
+
+@keyframes spin{
+
+    from{
+        transform:rotate(0deg);
+    }
+
+    to{
+        transform:rotate(360deg);
+    }
+
+}
+
+#loading h3{
+
+    margin-top:25px;
+
+}
+
+/* ===========================
+        RESULT
+=========================== */
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+.card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card h3{
+
+    margin-bottom:20px;
+
+    color:#60a5fa;
+
+}
+
+.card p{
+
+    line-height:1.7;
+
+}
+
+#riskScore{
+
+    font-size:45px;
+
+    font-weight:bold;
+
+    color:#22c55e;
+
+    margin-bottom:20px;
+
+}
+
+/* Progress Bar */
+
+.progress{
+
+    width:100%;
+
+    height:14px;
+
+    background:#334155;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+#progressBar{
+
+    width:0%;
+
+    height:100%;
+
+    background:#22c55e;
+
+    transition:1s;
+
+}
+/* ===========================
+        HISTORY SECTION
+=========================== */
+
+.history h2{
+    text-align:center;
+    margin-bottom:35px;
+    font-size:34px;
+}
+
+#historyContainer{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+}
+
+.history-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    padding:20px;
+
+    border-radius:18px;
+
+    transition:.3s;
+
+    border-left:6px solid #3b82f6;
+
+}
+
+.history-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.3);
+
+}
+
+.history-card h3{
+
+    color:#60a5fa;
+
+    margin-bottom:10px;
+
+}
+
+.history-card p{
+
+    margin:8px 0;
+
+    line-height:1.6;
+
+}
+
+/* ===========================
+      CYBER SAFETY TIPS
+=========================== */
+
+.tips h2{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    font-size:34px;
+
+}
+
+.tips-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:25px;
+
+}
+
+.tip{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    font-size:18px;
+
+}
+
+.tip:hover{
+
+    background:#2563eb;
+
+    transform:translateY(-8px);
+
+}
+
+/* ===========================
+        FOOTER
+=========================== */
+
+footer{
+
+    text-align:center;
+
+    padding:35px;
+
+    margin-top:60px;
+
+    background:rgba(255,255,255,.08);
+
+    font-size:17px;
+
+}
+
+/* ===========================
+      BUTTON ANIMATION
+=========================== */
+
+button{
+
+    transition:all .3s ease;
+
+}
+
+button:active{
+
+    transform:scale(.96);
+
+}
+
+/* ===========================
+      SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#0f172a;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#3b82f6;
+
+    border-radius:10px;
+
+}
+
+/* ===========================
+        RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.hero h1{
+
+    font-size:38px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+.scanner h2{
+
+    font-size:28px;
+
+}
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:600px){
+
+nav{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.logo{
+
+    font-size:24px;
+
+}
+
+.hero h1{
+
+    font-size:30px;
+
+}
+
+textarea{
+
+    height:180px;
+
+}
+
+#analyzeBtn{
+
+    font-size:18px;
+
+}
+
+section{
+
+    padding:40px 7%;
+
+}
+
+}
+
+/* ===========================
+      DARK MODE
+=========================== */
+
+.dark{
+
+    background:#020617;
+
+}
+
+.dark nav{
+
+    background:#0f172a;
+
+}
+
+.dark .card{
+
+    background:#1e293b;
+
+}
+
+.dark textarea{
+
+    background:#1e293b;
+
+}
+
+.dark .tip{
+
+    background:#1e293b;
+
+}
+
+.dark .history-card{
+
+    background:#1e293b;
+
+}
+
+.dark footer{
+
+    background:#0f172a;
+
+}
+
+/* ===========================
+      FADE ANIMATION
+=========================== */
+
+.card,
+.tip,
+.history-card{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamShield AI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/4d8d0d9d5d.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+    <div class="logo">
+        🛡 ScamShield AI
+    </div>
+
+    <button id="darkModeBtn">
+        🌙
+    </button>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <h1>
+        Detect Online Scams Before They Detect You
+    </h1>
+
+    <p>
+
+        Analyze suspicious SMS,
+        Emails,
+        WhatsApp messages,
+        Job offers,
+        and URLs using Artificial Intelligence.
+
+    </p>
+
+</section>
+
+<!-- ================= INPUT ================= -->
+
+<section class="scanner">
+
+    <h2>Paste Suspicious Content</h2>
+
+    <textarea
+        id="message"
+        placeholder="Paste suspicious SMS, Email, Job Offer, WhatsApp message or URL here..."></textarea>
+
+    <button id="analyzeBtn">
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+        Analyze with AI
+
+    </button>
+
+</section>
+
+<!-- ================= LOADING ================= -->
+
+<section id="loading" class="hidden">
+
+    <div class="spinner"></div>
+
+    <h3>
+
+        AI is analyzing...
+
+    </h3>
+
+</section>
+
+<!-- ================= RESULT ================= -->
+
+<section id="result" class="hidden">
+
+    <h2>Analysis Result</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Risk Score</h3>
+
+            <div id="riskScore">
+
+                0%
+
+            </div>
+
+            <div class="progress">
+
+                <div id="progressBar"></div>
+
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Scam Category</h3>
+
+            <p id="category">
+
+                -
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Summary</h3>
+
+            <p id="summary">
+
+                -
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Reasons</h3>
+
+            <ul id="reasons">
+
+            </ul>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Recommendation</h3>
+
+            <p id="recommendation">
+
+                -
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= HISTORY ================= -->
+
+<section class="history">
+
+    <h2>
+
+        Previous Scans
+
+    </h2>
+
+    <div id="historyContainer">
+
+    </div>
+
+</section>
+
+<!-- ================= TIPS ================= -->
+
+<section class="tips">
+
+    <h2>
+
+        Cyber Safety Tips
+
+    </h2>
+
+    <div class="tips-grid">
+
+        <div class="tip">
+            🔒 Never share OTP with anyone.
+        </div>
+
+        <div class="tip">
+            🌐 Always verify website URLs.
+        </div>
+
+        <div class="tip">
+            📧 Ignore suspicious emails.
+        </div>
+
+        <div class="tip">
+            💳 Don't click unknown payment links.
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    Built with ❤️ using HTML, CSS, JavaScript & Gemini AI
+
+</footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
